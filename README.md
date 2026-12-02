@@ -43,3 +43,19 @@ The project is based on retail data covering the period 2016–2024. The goal is
 ## Project Type
 
 Personal learning project developed to strengthen practical skills in data analytics and business intelligence.
+
+Dashboard Preview
+
+Sales Dashboard
+(Sales_1.png)
+(SalesPlan_1.png)
+
+
+Inventory Analysis
+(Stock.png)
+(Stores.png)
+
+
+
+Operations & Profitability
+(OPEX.png)
