@@ -58,3 +58,4 @@ Personal learning project developed to strengthen practical skills in data analy
 
 ### Operations & Profitability
 ![Operating Expenses](OPEX.png)
+![Operating Expenses](Margin.png)
